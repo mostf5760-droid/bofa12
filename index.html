@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>NADO LIBYA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Splash -->
+<div id="splash">
+  <h1>NADO LIBYA</h1>
+</div>
+
+<!-- Navbar -->
+<header class="navbar">
+  <div class="logo" onclick="openAbout()">NADO</div>
+  <nav>
+    <a href="#catalog">تصفح</a>
+    <a href="cart.html">السلة (<span id="cart-count">0</span>)</a>
+  </nav>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <h1 class="hero-title">NADO LIBYA</h1>
+</section>
+
+<!-- Filters -->
+<section class="filters">
+  <select id="sizeFilter" onchange="applyFilters()">
+    <option value="">كل المقاسات</option>
+    <option>S</option>
+    <option>M</option>
+    <option>L</option>
+    <option>XL</option>
+  </select>
+
+  <select id="priceFilter" onchange="applyFilters()">
+    <option value="">كل الأسعار</option>
+    <option value="low">أقل من 150</option>
+    <option value="high">أكثر من 150</option>
+  </select>
+</section>
+
+<!-- Catalog -->
+<section class="catalog" id="catalog">
+  <div class="catalog-grid" id="products"></div>
+</section>
+
+<!-- About -->
+<section class="about" id="about">
+  <h2>عن NADO LIBYA</h2>
+  <p>
+    NADO LIBYA براند ليبي متخصص في الملابس العصرية،
+    يجمع بين الفخامة، الجودة، والهوية القوية.
+  </p>
+</section>
+
+<!-- Contact -->
+<section class="contact">
+  <h2>تواصل معنا</h2>
+  <p>📞 0920823042</p>
+</section>
+
+<footer>© 2026 NADO LIBYA</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
